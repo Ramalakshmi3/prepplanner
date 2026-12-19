@@ -1,4 +1,4 @@
-# PrepPulse: Spaced-Repetition Interview Prep Planner (MERN)
+# PrepPlanner: Spaced-Repetition Interview Prep Planner (MERN)
 
 Most people prepare for interviews by reading a topic once and hoping it sticks. PrepPulse fixes that with **spaced repetition**: you add the topics you need to know, and the app tells you *when* to revise each one, right before you are likely to forget it.
 
