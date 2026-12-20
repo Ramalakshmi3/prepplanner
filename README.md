@@ -1,6 +1,7 @@
 # PrepPlanner: Spaced-Repetition Interview Prep Planner (MERN)
 
 Most people prepare for interviews by reading a topic once and hoping it sticks. PrepPulse fixes that with **spaced repetition**: you add the topics you need to know, and the app tells you *when* to revise each one, right before you are likely to forget it.
+*Repository: prepplanner. The application is called PrepPulse.*
 
 ## The problem it solves
 Revision is usually random: some topics are over-studied and others are forgotten. PrepPulse schedules every topic automatically, shows a daily "revise today" queue, and tracks a study streak so preparation stays consistent.
@@ -156,7 +157,6 @@ The in-memory database is downloaded the first time tests run, so internet is ne
 - - A review updates the topic and then saves a review record in two steps; two simultaneous reviews of one topic, or a failure between the steps, could leave them out of sync
 - Deleting a topic removes its review history in a second step, so a failure could leave orphan records
 - The "due today" queue returns at most 100 topics
-- - A review updates the topic and then saves a review record in two steps; two simultaneous reviews of one topic, or a failure between the steps, could leave them out of sync
 
 ### 1. Understanding the scheduling engine
 - **Task:** Asked Code0 to explain `server/services/scheduler.js` step by step.
