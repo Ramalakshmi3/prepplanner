@@ -158,17 +158,6 @@ The in-memory database is downloaded the first time tests run, so internet is ne
 - The "due today" queue returns at most 100 topics
 - - A review updates the topic and then saves a review record in two steps; two simultaneous reviews of one topic, or a failure between the steps, could leave them out of sync
 
-
-## Code0 usage experience
-<!--
-TODO: write 3-5 REAL activities from your own use of the Code0 extension. For each one:
- - what you asked Code0 to do
- - how it helped
- - what you checked yourself (tests you ran, code you read, edge cases you tried)
- - the outcome (what you kept, changed or rejected)
-Be honest and specific. You will be asked to explain this.
--->
-
 ### 1. Understanding the scheduling engine
 - **Task:** Asked Code0 to explain `server/services/scheduler.js` step by step.
 - **How Code0 helped:** My first prompt failed. Code0 could not find the file, and it answered about a code-review workflow that does not exist in my project. After I pasted the file's contents into the chat, it gave a clear walkthrough of the constants, the timezone helpers, the stage rules for each rating, and the streak logic.
